@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Fail Digital Pendidikan Moral SKPTK 2026</title>
+    <style>
+        /* Tetapan Asas */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #121212; /* Hitam Deep */
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Bahagian Atas (Header) */
+        header {
+            text-align: center;
+            padding: 50px 20px 20px 20px;
+            width: 100%;
+        }
+
+        .logo-container {
+            margin-bottom: 25px;
+        }
+
+        .logo-sekolah {
+            width: 130px;
+            height: 130px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            border: 5px solid #ffcc00; /* Kuning Diraja */
+            object-fit: contain;
+            padding: 8px;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+        }
+
+        h1 {
+            color: #ffcc00;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: 1.5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            line-height: 1.4;
+            max-width: 80%;
+            margin: 0 auto;
+        }
+
+        /* Bahagian Butang (Main Content) */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 30px 20px;
+            width: 100%;
+            max-width: 550px;
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 110px;
+            border-radius: 18px; /* Bulat bucu */
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1rem;
+            padding: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(255, 204, 0, 0.25);
+        }
+
+        .btn-kuning {
+            background-color: #ffcc00;
+            color: #000000;
+            border: 2px solid #ffcc00;
+        }
+
+        .btn-putih {
+            background-color: #ffffff;
+            color: #000000;
+            border: 2px solid #ffffff;
+        }
+
+        /* Bahagian Bawah (Footer) */
+        footer {
+            background-color: #ffcc00;
+            width: 100%;
+            padding: 18px 0;
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .motto {
+            color: #000000;
+            font-weight: 900;
+            letter-spacing: 4px;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        /* Responsif untuk Telefon Bimbit */
+        @media (max-width: 480px) {
+            header { padding: 30px 15px; }
+            
+            .logo-sekolah { width: 110px; height: 110px; }
+
+            .container {
+                grid-template-columns: 1fr; /* Jadi 1 kolum di phone */
+                gap: 15px;
+            }
+            
+            h1 { font-size: 1.6rem; }
+            h2 { font-size: 0.95rem; }
+            
+            .btn { height: 90px; }
+            
+            .motto { font-size: 0.85rem; letter-spacing: 2px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bahagian Atas -->
+    <header>
+        <div class="logo-container">
+            <img src="https://upload.wikimedia.org/wikipedia/ms/0/00/Lencana_Sekolah_Kebangsaan_Permatang_Tok_Kandu.jpg" alt="Logo SKPTK" class="logo-sekolah">
+        </div>
+        <h1>PORTAL FAIL DIGITAL</h1>
+        <h2>PANITIA PENDIDIKAN MORAL<br>SK PERMATANG TOK KANDU</h2>
+    </header>
+
+    <!-- Bahagian Butang Utama -->
+    <main class="container">
+        <!-- Sila gantikan '#' dengan link Google Drive/URL sebenar -->
+        <a href="#" class="btn btn-kuning">DSKP</a>
+        <a href="#" class="btn btn-putih">RPT</a>
+        <a href="#" class="btn btn-kuning">ERPH CHATBOT</a>
+        <a href="#" class="btn btn-putih">APP ANUGERAH</a>
+    </main>
+
+    <!-- Bahagian Footer -->
+    <footer>
+        <p class="motto">MUMTAZ • EXCELLENT • HEBAT</p>
+    </footer>
+
+    <script>
+        // Notifikasi ringkas jika pautan masih belum dikemaskini
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                if(this.getAttribute('href') === "#") {
+                    e.preventDefault();
+                    alert("Pautan bagi " + this.innerText + " akan dikemaskini untuk sesi 2026.");
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
